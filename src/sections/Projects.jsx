@@ -82,14 +82,6 @@ const projects = [
     image: "/portfolio/projects/tukkuruk.png",
     link: "https://tukkuruk.com/",
   },
-  {
-    title: "XFactor Training Systems",
-    description:
-      "Built an online coaching platform with custom enrollments, coach interaction tools, practice notes, affiliate management, and Stripe-powered payment processing.",
-    tags: ["jQuery", "PHP", "Stripe API", "Custom Business Logic"],
-    image: "/portfolio/projects/xfactortrainingsystems.png",
-    link: "https://xfactortrainingsystems.com/",
-  },
 ];
 
 export const Projects = () => {
