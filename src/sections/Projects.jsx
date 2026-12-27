@@ -3,20 +3,28 @@ import { motion as Motion, useReducedMotion, useScroll, useTransform } from "fra
 import { FaArrowUpRightFromSquare } from "react-icons/fa6";
 const projects = [
   {
+    title: "Chatflow",
+    description:
+      "Created AI-powered chatbot platform with automated customer support, lead generation, and multi-channel integrations.",
+    image: "/portfolio/projects/chatflow.png",
+    tags: ["Drizzle", "Langchain", "Next.js", "PostgreSQL", "Stripe", "Tailwind", "TypeScript"],
+    link: "https://chatflow.co/",
+  },
+  {
+    title: "Usecadence",
+    description:
+      "Created AI-powered screen recording platform with voice enhancement, accent transformation, and video editing capabilities.",
+    image: "/portfolio/projects/usecadence.png",
+    tags: ["Next.js", "Prisma", "PostgreSQL", "Tailwind", "JWT", "TypeScript"],
+    link: "https://usecadence.co/",
+  },
+  {
     title: "BaysideCEU",
     description:
       "Developed an auditing platform featuring course schedules, audit reports, and an administrative workflow for submitting course completions to CEBroker for certification processing.",
     tags: ["Javascript", "React JS", "PHP", "Custom Auditing Solution", "CEBroker API"],
     image: "/portfolio/projects/baysideceu.png",
     link: "https://baysideceu.com/",
-  },
-  {
-    title: "Chatflow",
-    description:
-      "A full-featured e-commerce solution with inventory management, payment processing, and analytics dashboard.",
-    image: "/portfolio/projects/chatflow.png",
-    tags: ["Langchain", "Next.js", "PostgreSQL", "Stripe", "Tailwind"],
-    link: "https://chatflow.co/",
   },
   {
     title: "CEU Creations Inc",
@@ -127,10 +135,7 @@ export const Projects = () => {
 
         <div className="projects-header container mx-auto px-6 text-center max-w-3xl relative z-10">
           <span className="text-secondary-foreground text-sm font-medium tracking-wider uppercase">Featured Work</span>
-          <h2
-            id="projects-title"
-            className="text-4xl md:text-5xl font-bold mt-4 mb-6 text-secondary-foreground"
-          >
+          <h2 id="projects-title" className="text-4xl md:text-5xl font-bold mt-4 mb-6 text-secondary-foreground">
             Projects that
             <span className="font-serif italic font-normal text-white"> make an impact.</span>
           </h2>
